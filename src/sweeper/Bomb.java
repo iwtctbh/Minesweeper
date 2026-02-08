@@ -1,5 +1,7 @@
 package sweeper;
 
+import java.util.Objects;
+
 class Bomb {
     private Matrix bombMap;
     private int totalBombs;
@@ -40,5 +42,9 @@ class Bomb {
         for (Coord around: Ranges.getCoordsAround(coord))
             if (Box.BOMB != bombMap.get(around))
                 bombMap.set(around, bombMap.get(around).getNextNumberBox());
+    }
+
+    int getTotalBombs() {
+        return totalBombs;
     }
 }

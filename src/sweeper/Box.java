@@ -25,4 +25,9 @@ public enum Box {
     Box getNextNumberBox () {
         return Box.values()[this.ordinal() + 1];
     }
+
+    int getNumber() {
+        return this.ordinal();
+    }
+
 }
